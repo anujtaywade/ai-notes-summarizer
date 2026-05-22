@@ -49,7 +49,7 @@ def get_llm() -> ChatGoogleGenerativeAI:
         )
 
     return ChatGoogleGenerativeAI(
-        model=os.getenv("GEMINI_MODEL", "gemini-1.5-flash"),
+        model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
         google_api_key=api_key,
         temperature=0.2,
         max_retries=int(os.getenv("GEMINI_MAX_RETRIES", "1")),
